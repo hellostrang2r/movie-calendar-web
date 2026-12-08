@@ -1,0 +1,53 @@
+name: Deploy Movie Calendar
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '.github/workflows/deploy_pages.yml'
+  workflow_dispatch:
+  workflow_call:
+
+concurrency:
+  group: movie-calendar-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Set the Pages base path
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import os
+          p = Path("docs/index.html")
+          html = p.read_text(encoding="utf-8")
+          tag = '<base href="/">'
+          if html.count(tag) != 1:
+              raise SystemExit("Expected exactly one root base path")
+          base = os.environ.get("BASE_PATH", "").rstrip("/") + "/"
+          p.write_text(html.replace(tag, f'<base href="{base}">'), encoding="utf-8")
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4
+        id: deployment
