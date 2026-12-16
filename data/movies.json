@@ -5612,6 +5612,18 @@
     "status": "saved"
   },
   {
+    "movieCd": "20267708",
+    "movieNm": "우리는 외계인",
+    "openDt": "2027-01-06",
+    "genreNm": "애니메이션,드라마",
+    "nationAlt": "일본",
+    "director": "카도와키 코헤이",
+    "isReRelease": false,
+    "overview": "어디서도 눈에 띄지 않던 평범한 소년 ‘츠바사’는 어느 봄날, 반에서 모두의 동경인 ‘교타로’와 하나뿐인 단짝이 된다. 둘만의 암호 같은 놀이, 시시콜콜한 대화, 노을빛 가득한 귀갓길, 온 세상이 오직 자신들만을 위해 존재하는 것 같았다. 하지만 어느 날 ‘츠바사’는 ‘교타로’가 사물함 깊숙이 숨겨둔 비밀을 발견한다. 가장 가까웠던 친구는 점차 낯선 존재로 변해가고, 두 소년의 특별했던 우정은 위기를 맞이하는데…",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/qfqy3MM2bj1AfdVQGLxFt4ITABF.jpg",
+    "status": "saved"
+  },
+  {
     "movieCd": "20258141",
     "movieNm": "젠플루언서",
     "openDt": "2027-01-06",
@@ -5633,6 +5645,18 @@
     "isReRelease": false,
     "overview": "미대생 서진이 전설적인 화가 정환석이 남긴 유작 '화'를 마주한 후 벌어지는 여러 사건과 그 속에 숨겨진 비밀을 다룬 오컬트 스릴러 영화",
     "posterUrl": "https://image.tmdb.org/t/p/w500/8Ik9ffJZcrDyUPnw53qZyY9d8rz.jpg",
+    "status": "saved"
+  },
+  {
+    "movieCd": "20250824",
+    "movieNm": "고딩형사",
+    "openDt": "2027-01-13",
+    "genreNm": "액션,코미디",
+    "nationAlt": "한국",
+    "director": "양준호",
+    "isReRelease": false,
+    "overview": "의문의 사건을 해결하기 위해 고등학교에 위장 잠입한 형사 ‘희연’. 동안 외모 때문에 억지로 고등학생 행세를 하는 것도 서러운데, 같은 반 아이들 사이에서는 유행에 뒤처져 낄 데 없는 신세가 된다. 한편, 같은 날 전학 온 진짜 고등학생 ‘규진’. 산전수전 다 겪은 외모 탓에 오히려 잠입형사로 오해 받기 시작하고 공부는 뒷전, 얼떨결에 위장 수사에 휘말려 희연과 한 팀이 된다. 공부가 가장 쉬운 형사, 수사가 제일 재밌는 고딩. 정반대의 처지가 된 두 사람 앞에 상상조차 못 한 거대한 사건이 펼쳐지는데!",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/wUoLzYeVZBjipCek2uiOCT0UuN6.jpg",
     "status": "saved"
   },
   {
