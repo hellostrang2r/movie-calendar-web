@@ -1,29 +1,5 @@
 [
   {
-    "movieCd": "20262701",
-    "movieNm": "듄: 파트 3",
-    "openDt": "2026-12-16",
-    "genreNm": "액션,SF",
-    "nationAlt": "미국",
-    "director": "드니 빌뇌브",
-    "isReRelease": false,
-    "overview": "절대 권력을 상속받은 폴이 피할 수 없는 운명을 선택하며 마주하게 되는 거대한 전쟁과 갈등을 그린 액션 블록버스터",
-    "posterUrl": "https://t1.daumcdn.net/news/202603/19/sportsdonga/20260319081427154ewad.jpg",
-    "status": "saved"
-  },
-  {
-    "movieCd": "20250808",
-    "movieNm": "어벤져스: 둠스데이",
-    "openDt": "2026-12-16",
-    "genreNm": "SF,액션,모험",
-    "nationAlt": "미국",
-    "director": "안소니 루소",
-    "isReRelease": false,
-    "overview": "천재 과학자 빅터에서 세상을 위협하는 절대적 존재로 거듭난 닥터 둠. 신의 경지에 오른 그의 등장과 함께 둠의 시대가 열리고 전 세계는 사상 초유의 위기에 직면한다. 닥터 둠에 맞서기 위해 서로 다른 세계의 히어로들이 새로운 어벤져스로 다시 뭉치고 마침내 모두의 운명을 건 피할 수 없는 전쟁의 서막이 오르는데…",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
-    "status": "saved"
-  },
-  {
     "movieCd": "20268588",
     "movieNm": "파더랜드",
     "openDt": "2026-12-23",
@@ -228,6 +204,18 @@
     "status": "saved"
   },
   {
+    "movieCd": "20265939",
+    "movieNm": "쥬만지: 오픈 월드",
+    "openDt": "2027-01-13",
+    "genreNm": "모험,코미디,판타지",
+    "nationAlt": "미국",
+    "director": "제이크 캐스단",
+    "isReRelease": false,
+    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
+    "status": "saved"
+  },
+  {
     "movieCd": "20269267",
     "movieNm": "청춘 돼지는 디어프렌드의 꿈을 꾸지 않는다",
     "openDt": "2027-01-13",
@@ -249,6 +237,18 @@
     "isReRelease": false,
     "overview": "일본을 축구 월드컵 우승으로 이끌 혁명적인 스트라이커를 육성하는 시설, ‘푸른 감옥(블루 록)’에 전국의 고등학생 공격수(FW) 300명이 소집된다. 끝까지 살아남을 수 있는 자는 단 한 명뿐. 패자는 국가대표 자격을 평생 박탈당하는 치열한 서바이벌 매치에 자신의 축구 인생을 걸고 도전하는 주인공. 세계 최고의 “에고이스트” 스트라이커 자리를 쟁취하라 과연 살아남을 자는 누구인가?",
     "posterUrl": "https://image.tmdb.org/t/p/w500/8EOuBxH8cqkVFdblOOduNsC0TuU.jpg",
+    "status": "saved"
+  },
+  {
+    "movieCd": "20266300",
+    "movieNm": "오리샤의 후예: 피와 뼈의 아이들",
+    "openDt": "2027-01-20",
+    "genreNm": "판타지,액션,모험",
+    "nationAlt": "미국",
+    "director": "지나 프린스-바이스우드",
+    "isReRelease": false,
+    "overview": "신들의 축복으로 마법의 힘을 지니게 된 한 여성이, 그 힘의 사용이 금지된 세상에서 공주와 손을 잡고 신들을 소환해 억압적인 체제를 무너뜨리려 한다.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/5r3ZVwKK6to07UpGGsm8CdXgxpZ.jpg",
     "status": "saved"
   },
   {
