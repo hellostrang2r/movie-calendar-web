@@ -5504,6 +5504,18 @@
     "posterUrl": "https://img.festival-cannes.com/eyJidWNrZXQiOiJtZWRpYSIsImtleSI6InVwbG9hZHNcLzIwMjNcLzAzXC8xOTAwMy5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjE2MDAsImZpdCI6ImNvdmVyIn19fQ%3D%3D"
   },
   {
+    "movieCd": "20265152",
+    "movieNm": "로맨틱 컴퓨터",
+    "openDt": "2026-12-30",
+    "genreNm": "로맨스,SF,코미디",
+    "nationAlt": "미국,영국",
+    "director": "스티브 배런",
+    "isReRelease": false,
+    "overview": "똑똑하지만 빈틈많은 건축기사 마일스. 아름다운 첼리스트 매들린. 호기심 덩어리 퍼스널 컴퓨터 에드가. 마일스가 우연히 들여온 퍼스널 컴퓨터, 놀라웁게도 그 컴퓨터는 연주도하고 생각도 하고 자신의 이름을 '에드가'라고 밝히기까지 한다. 마침내 마일스의 여자친구 매들린마저 빼앗으려고 하는데.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/b50Q5KIyddzT6IxuiaZubMmKtfv.jpg",
+    "status": "saved"
+  },
+  {
     "movieCd": "20269045",
     "movieNm": "미스터리 택배",
     "openDt": "2026-12-30",
@@ -5765,6 +5777,18 @@
     "isReRelease": false,
     "overview": "과거와 미래를 넘나드는 브레드와 윌크의 초특급 타임머신 대모험! 평화로운 베이커리타운에 닥친 절체절명의 위기는 과연?! 타임머신을 타고 과거와 미래를 오가게 된 브레드와 윌크는 지금과는 전혀 다른 모습의 베이커리타운과 마주하게 된다. 브레드는 노비로, 윌크는 성주로 뒤바뀐 세계! 게다가 미래에는 로봇 소시지 군단이 빵과 디저트를 지배하고 있다?! 베이커리타운을 장악하려는 천재 빌런 감자칩의 음모와 거대한 로봇 군단의 위협! 과연 브레드와 윌크는 시공간을 넘나드는 모험 끝에 잘못된 미래를 바로잡고 베이커리타운을 지켜낼 수 있을까? 지금껏 본 적 없는 브레드와 윌크의 새로운 모험이 시작된다!",
     "posterUrl": "https://image.tmdb.org/t/p/w500/qSHyWOZ96k2ryhWcmIkBTc2n1AA.jpg",
+    "status": "saved"
+  },
+  {
+    "movieCd": "20268388",
+    "movieNm": "광야시대",
+    "openDt": "2027-01-27",
+    "genreNm": "SF,판타지,드라마",
+    "nationAlt": "중국",
+    "director": "비간",
+    "isReRelease": false,
+    "overview": "어느 미래의 광야시대. 꿈꾸지 않는 자들은 영생할 수 있다는 비밀을 발견한 인류는, 비밀리에 계속 꿈을 꾸면서 역사에 혼동을 가져오고 시간의 오류를 만드는 ‘판타스머’들을 각성시키고자 한다. ‘빅 아더’는 판타스머를 깨우고 시간을 순차적으로 흐르게 만드는 사람들인데, 그중 한 빅 아더는 오랫동안 숨어서 꿈을 꾸는 판타스머를 찾아다닌다. 마침내 판타스머를 맞닥뜨린 빅 아더는, 그에게 마지막으로 꿈을 꿀 수 있는 시간을 허락한다. 그렇게 판타스머는, 100년의 시간을 넘나들면서 네 번의 꿈을 꾼다.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/bcRK1CIG07LoRlHPSbnXem8IMDa.jpg",
     "status": "saved"
   }
 ]
