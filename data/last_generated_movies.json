@@ -1,17 +1,5 @@
 [
   {
-    "movieCd": "20268588",
-    "movieNm": "파더랜드",
-    "openDt": "2026-12-23",
-    "genreNm": "드라마,역사",
-    "nationAlt": "영국",
-    "director": "파벨 파블리코프스키",
-    "isReRelease": false,
-    "overview": "노벨문학상을 수상한 대문호 토마스 만. 긴 망명 생활을 마치고, 양측 독일에서의 괴테상 수상을 위한 여정을 시작한다. 서쪽 프랑크푸르트에서 동쪽 바이마르까지 그의 딸 에리카 만과 함께. 그러나 뜻밖의 전언이 도착한 날, 두 사람의 여정은 걷잡을 수 없이 흔들리기 시작하는데... 16년 만의 귀향, 그곳은 여전히 집일까?",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/rRf5c8zMvRjJpwCkvzOIC4tfRhB.jpg",
-    "status": "saved"
-  },
-  {
     "movieCd": "20258188",
     "movieNm": "겨울날들",
     "openDt": "2026-12-30",
@@ -273,6 +261,18 @@
     "isReRelease": false,
     "overview": "로마의 지배 아래 유대를 통치하던 헤로데 대왕, 권력을 지키기 위해서는 그 어떤 잔혹한 짓도 행한 그가 자신의 왕좌를 뒤흔들 ‘새로운 유대의 왕’의 탄생 예언을 듣고 두려움에 휩싸인다. 베들레헴에서 예언 속의 아이가 태어났다는 소식을 들은 헤로데는 아이를 제거하기 위해 2세 이하 영아들은 모두 제거하라는 명령을 내리고, 그런 가운데, 신의 선택으로 인류를 구원할 아이를 나은 마리아와 요셉은 갓 태어난 아이를 지키기 위해 목숨을 걸고 도망쳐야 할 운명에 놓이는데…",
     "posterUrl": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+    "status": "saved"
+  },
+  {
+    "movieCd": "20263641",
+    "movieNm": "트로피 ",
+    "openDt": "2027-01-20",
+    "genreNm": "드라마",
+    "nationAlt": "일본",
+    "director": "손명아",
+    "isReRelease": false,
+    "overview": "“소희는 왜 춤추고 있어?” K-POP 아이돌 콘서트에 가고 싶어서 아빠가 간직한 북한 훈장을 몰래 팔아버리고. 모두 다 흔들리는. 소희, 마음의 이야기.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/3NXSRsKPeaxQ9zvqOBctDnAxiep.jpg",
     "status": "saved"
   },
   {
