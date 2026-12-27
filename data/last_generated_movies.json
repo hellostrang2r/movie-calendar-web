@@ -72,6 +72,18 @@
     "status": "saved"
   },
   {
+    "movieCd": "20246317",
+    "movieNm": "풍류일대",
+    "openDt": "2026-12-31",
+    "genreNm": "드라마",
+    "nationAlt": "중국",
+    "director": "지아 장 커",
+    "isReRelease": false,
+    "overview": "2001년 중국 북동부 도시 다퉁. 가수, 모델, 클럽 걸로 생계를 유지하던 차오차오는 열애 중이던 매니저 빈에게 이별통보를 받는다. 차오차오는 그를 찾기로 결심하여 길을 떠나고 마침내 빈을 발견하지만 결국 둘은 헤어진다. 두 사람은 눈에 띄게 나이를 먹은 후 결국 코로나 시대의 중국에서 다시 만난다.",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/27pwsYTYpOsgg0v87kejO5d585g.jpg",
+    "status": "saved"
+  },
+  {
     "movieCd": "20268205",
     "movieNm": "뽀로로 극장판 하늘도시 대모험",
     "openDt": "2027-01-01",
@@ -237,6 +249,18 @@
     "isReRelease": false,
     "overview": "일본을 축구 월드컵 우승으로 이끌 혁명적인 스트라이커를 육성하는 시설, ‘푸른 감옥(블루 록)’에 전국의 고등학생 공격수(FW) 300명이 소집된다. 끝까지 살아남을 수 있는 자는 단 한 명뿐. 패자는 국가대표 자격을 평생 박탈당하는 치열한 서바이벌 매치에 자신의 축구 인생을 걸고 도전하는 주인공. 세계 최고의 “에고이스트” 스트라이커 자리를 쟁취하라 과연 살아남을 자는 누구인가?",
     "posterUrl": "https://image.tmdb.org/t/p/w500/8EOuBxH8cqkVFdblOOduNsC0TuU.jpg",
+    "status": "saved"
+  },
+  {
+    "movieCd": "20268701",
+    "movieNm": "옐로우 레터스: 발신인 미상",
+    "openDt": "2027-01-20",
+    "genreNm": "드라마",
+    "nationAlt": "독일",
+    "director": "일케르 차탁",
+    "isReRelease": false,
+    "overview": "국립극단에서 연출과 연기를 맡아온 감독·배우 부부 데리야와 아지즈는 정부의 탄압으로 하루아침에 일자리를 잃는다. 생활고에 내몰린 가족은 아지즈의 어머니 집으로 거처를 옮기고, 새로운 환경 속에서 자신들의 이상과 신념을 어디까지 타협할 수 있을지 고민하게 되는데….",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/lkNaqaqiSWQDWMyzhuT9aVQZuCd.jpg",
     "status": "saved"
   },
   {
