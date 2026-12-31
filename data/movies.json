@@ -5660,6 +5660,18 @@
     "status": "saved"
   },
   {
+    "movieCd": "20269792",
+    "movieNm": "아이스 트랩: 북극 생존",
+    "openDt": "2027-01-07",
+    "genreNm": "드라마,스릴러",
+    "nationAlt": "핀란드",
+    "director": "Taavi Vartia",
+    "isReRelease": false,
+    "overview": "유명 피겨 스케이팅 선수 ‘에밀리’는 북극해에서 갑작스러운 빙하 붕괴로 유빙 위에 고립된다. 구조를 기다리는 사이 유빙은 점점 남쪽으로 떠내려가며 녹기 시작하고, 발 디딜 곳조차 위태로운 얼음 위에서 추위와 거센 자연의 위협에 맞서야 한다. 시간이 흐를수록 생존 가능성은 희박해지고, 누구의 도움도 기대할 수 없는 절체절명의 상황. 과연 에밀리는 끝까지 살아남아 무사히 돌아갈 수 있을 것인가!",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8iMLDKlddovlT4HTHo1mIwOQZ8N.jpg",
+    "status": "saved"
+  },
+  {
     "movieCd": "20261010",
     "movieNm": "피화",
     "openDt": "2027-01-12",
@@ -5873,6 +5885,18 @@
     "isReRelease": false,
     "overview": "어느 미래의 광야시대. 꿈꾸지 않는 자들은 영생할 수 있다는 비밀을 발견한 인류는, 비밀리에 계속 꿈을 꾸면서 역사에 혼동을 가져오고 시간의 오류를 만드는 ‘판타스머’들을 각성시키고자 한다. ‘빅 아더’는 판타스머를 깨우고 시간을 순차적으로 흐르게 만드는 사람들인데, 그중 한 빅 아더는 오랫동안 숨어서 꿈을 꾸는 판타스머를 찾아다닌다. 마침내 판타스머를 맞닥뜨린 빅 아더는, 그에게 마지막으로 꿈을 꿀 수 있는 시간을 허락한다. 그렇게 판타스머는, 100년의 시간을 넘나들면서 네 번의 꿈을 꾼다.",
     "posterUrl": "https://image.tmdb.org/t/p/w500/bcRK1CIG07LoRlHPSbnXem8IMDa.jpg",
+    "status": "saved"
+  },
+  {
+    "movieCd": "20234715",
+    "movieNm": "소리굴다리",
+    "openDt": "2027-01-27",
+    "genreNm": "SF,다큐멘터리",
+    "nationAlt": "한국",
+    "director": "구파수 륜호이",
+    "isReRelease": false,
+    "overview": "근미래, 지구의 종말을 앞두고 일군의 예술가들이 종말을 막기 위해 벌이는 기발한 퍼포먼스극이자 다큐 픽션",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hnHFTuVqqLOVhsskDenJiEuXxzy.jpg",
     "status": "saved"
   }
 ]

@@ -1,77 +1,5 @@
 [
   {
-    "movieCd": "20258188",
-    "movieNm": "겨울날들",
-    "openDt": "2026-12-30",
-    "genreNm": "드라마",
-    "nationAlt": "한국",
-    "director": "최승우",
-    "isReRelease": false,
-    "overview": "어떤 사건도 생기지 않고, 이야기의 진행 과정에서 누가 주인공인지도 분간하기 어렵다. 아무 대사도 없으며, 인물들은 어떤 말도 하지 않고 묵묵히 겨울 한 철을 지낸다. 다른 인물들도 아무 말을 하지 않는다. 리듬처럼 일정한 간격을 두고 반복해서 등장하는 퇴근 시간 전철 안의 가득 찬 승객들도 아무 말도 안 한다. 새벽에 골목길을 내려가고, 깊은 밤 가파른 계단을 오른다.",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/9TeqppbRVmAjNOXlmuU7MXHmHgi.jpg",
-    "status": "saved"
-  },
-  {
-    "movieCd": "20256407",
-    "movieNm": "그래도, 사랑해.",
-    "openDt": "2026-12-30",
-    "genreNm": "드라마",
-    "nationAlt": "한국",
-    "director": "Kim Jun-seok",
-    "isReRelease": false,
-    "overview": "퇴근 후 준석은 아내에게 있었던 속상한 일을 전해 듣는다. 특유의 넉살로 오해를 잘 풀어냈 지만 이후에 더 큰 오해가 쌓이고 만다. 대화로 위기를 넘긴 것도 잠시, 이번에는 연기를 하 고픈 둘의 열정이 맞부딪힌다. 셀프 오디션으로 결과를 내지 못한 둘은 집으로 찾아오는 손님 들에게 계속해서 서로의 연기를 보여준다.",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/sY1urqSSjAry0kc5cRest8mXRmp.jpg",
-    "status": "saved"
-  },
-  {
-    "movieCd": "20245776",
-    "movieNm": "글로리아!",
-    "openDt": "2026-12-30",
-    "genreNm": "드라마,음악",
-    "nationAlt": "이탈리아,스위스",
-    "director": "마르게리타 비카리오",
-    "isReRelease": false,
-    "overview": "이탈리아 베니스의 수녀원. 음악적 재능을 타고났지만, 수녀원에서 허드렛일을 하는 테레사는 창고를 청소하다 신문물에 가까운 피아노를 발견한다. 테레사의 피아노 소리는 수녀원 성가대 소녀들의 귀에 흘러든다.",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ojAu4E57qgw1p0S8Yoolw5xnnYx.jpg",
-    "status": "saved"
-  },
-  {
-    "movieCd": "20265152",
-    "movieNm": "로맨틱 컴퓨터",
-    "openDt": "2026-12-30",
-    "genreNm": "로맨스,SF,코미디",
-    "nationAlt": "미국,영국",
-    "director": "스티브 배런",
-    "isReRelease": false,
-    "overview": "똑똑하지만 빈틈많은 건축기사 마일스. 아름다운 첼리스트 매들린. 호기심 덩어리 퍼스널 컴퓨터 에드가. 마일스가 우연히 들여온 퍼스널 컴퓨터, 놀라웁게도 그 컴퓨터는 연주도하고 생각도 하고 자신의 이름을 '에드가'라고 밝히기까지 한다. 마침내 마일스의 여자친구 매들린마저 빼앗으려고 하는데.",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/b50Q5KIyddzT6IxuiaZubMmKtfv.jpg",
-    "status": "saved"
-  },
-  {
-    "movieCd": "20269045",
-    "movieNm": "미스터리 택배",
-    "openDt": "2026-12-30",
-    "genreNm": "다큐멘터리,모험,가족",
-    "nationAlt": "노르웨이",
-    "director": "Silje Evensmo Jacobsen",
-    "isReRelease": false,
-    "overview": "20년 동안 매년 크리스마스마다 정체불명의 선물을 받아온 노르웨이 가족의 이야기를 어린 남매가 직접 탐정처럼 추적하면서, 선물의 발신인뿐 아니라 가족의 과거와 사랑을 찾아가는 따뜻하고 유쾌한 가족 다큐멘터리",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/9YQDQWhsb9XYHn8hfO58ScFqxdo.jpg",
-    "status": "saved"
-  },
-  {
-    "movieCd": "20258714",
-    "movieNm": "천사의 알",
-    "openDt": "2026-12-30",
-    "genreNm": "애니메이션,판타지,미스터리,SF",
-    "nationAlt": "일본",
-    "director": "오시이 마모루",
-    "isReRelease": false,
-    "overview": "“그 알에는 무엇이 들어있니?” 황량하고 신비로운 느낌이 감도는 세상, 잠에서 깨어난 어린 소녀가 알을 품고 있다. 화석이 되어버린 동물들의 뼈와 거대한 물고기 그림자가 넘실대는 폐허 사이에서 십자가를 든 한 소년이 나타난다. “알을 깨보지 않으면 안에 무엇이 들어 있는지 알 수가 없단다”",
-    "posterUrl": "https://image.tmdb.org/t/p/w500/ri1r3kXeB8th5TyeNL6rEfg9iiW.jpg",
-    "status": "saved"
-  },
-  {
     "movieCd": "20246317",
     "movieNm": "풍류일대",
     "openDt": "2026-12-31",
@@ -153,6 +81,18 @@
     "isReRelease": false,
     "overview": "빛을 보지 못한 싱어송라이터 ‘이진’은 또 다른 나를 완벽한 스타로 만들어주는 시스템 ‘젠플루언서’에 자신의 음악과 재능을 맡긴다. 그렇게 ‘이진’을 원형으로 탄생한 버추얼 아이돌 ‘지나’ 시스템이 ‘이진’의 정보와 감정을 학습할수록 ‘지나’는 더욱 완벽한 스타가 되어가고, 순식간에 전 세계의 사랑을 독차지한다. 그러나 성공에 눈뜬 ‘지나’는 더 완벽해지기 위해 이진의 모든 것을 탐하기 시작하고, 결국 ‘이진’의 모든 것을 차지하려 든다. ‘이진’은 과연 ‘지나’로부터 자신을 지킬 수 있을까?",
     "posterUrl": "https://image.tmdb.org/t/p/w500/qQ4xw2xCxWAXkMEwDCsEw9pkqj6.jpg",
+    "status": "saved"
+  },
+  {
+    "movieCd": "20269792",
+    "movieNm": "아이스 트랩: 북극 생존",
+    "openDt": "2027-01-07",
+    "genreNm": "드라마,스릴러",
+    "nationAlt": "핀란드",
+    "director": "Taavi Vartia",
+    "isReRelease": false,
+    "overview": "유명 피겨 스케이팅 선수 ‘에밀리’는 북극해에서 갑작스러운 빙하 붕괴로 유빙 위에 고립된다. 구조를 기다리는 사이 유빙은 점점 남쪽으로 떠내려가며 녹기 시작하고, 발 디딜 곳조차 위태로운 얼음 위에서 추위와 거센 자연의 위협에 맞서야 한다. 시간이 흐를수록 생존 가능성은 희박해지고, 누구의 도움도 기대할 수 없는 절체절명의 상황. 과연 에밀리는 끝까지 살아남아 무사히 돌아갈 수 있을 것인가!",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/8iMLDKlddovlT4HTHo1mIwOQZ8N.jpg",
     "status": "saved"
   },
   {
@@ -369,6 +309,18 @@
     "isReRelease": false,
     "overview": "어느 미래의 광야시대. 꿈꾸지 않는 자들은 영생할 수 있다는 비밀을 발견한 인류는, 비밀리에 계속 꿈을 꾸면서 역사에 혼동을 가져오고 시간의 오류를 만드는 ‘판타스머’들을 각성시키고자 한다. ‘빅 아더’는 판타스머를 깨우고 시간을 순차적으로 흐르게 만드는 사람들인데, 그중 한 빅 아더는 오랫동안 숨어서 꿈을 꾸는 판타스머를 찾아다닌다. 마침내 판타스머를 맞닥뜨린 빅 아더는, 그에게 마지막으로 꿈을 꿀 수 있는 시간을 허락한다. 그렇게 판타스머는, 100년의 시간을 넘나들면서 네 번의 꿈을 꾼다.",
     "posterUrl": "https://image.tmdb.org/t/p/w500/bcRK1CIG07LoRlHPSbnXem8IMDa.jpg",
+    "status": "saved"
+  },
+  {
+    "movieCd": "20234715",
+    "movieNm": "소리굴다리",
+    "openDt": "2027-01-27",
+    "genreNm": "SF,다큐멘터리",
+    "nationAlt": "한국",
+    "director": "구파수 륜호이",
+    "isReRelease": false,
+    "overview": "근미래, 지구의 종말을 앞두고 일군의 예술가들이 종말을 막기 위해 벌이는 기발한 퍼포먼스극이자 다큐 픽션",
+    "posterUrl": "https://image.tmdb.org/t/p/w500/hnHFTuVqqLOVhsskDenJiEuXxzy.jpg",
     "status": "saved"
   }
 ]
