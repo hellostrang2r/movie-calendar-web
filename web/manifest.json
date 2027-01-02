@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "국내 영화 개봉 예정작과 재개봉 일정을 확인할 수 있는 캘린더입니다.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
